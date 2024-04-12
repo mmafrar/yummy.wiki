@@ -1,0 +1,1 @@
+© 2024 Yummy. All rights reserved.
