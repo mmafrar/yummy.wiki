@@ -2,7 +2,7 @@
 
 Below is the mind map for the project which consists of 4 main modules.
 
-![Mind Map](/images/mind-map.jpeg)
+[[/images/mind-map.jpeg|alt=octocat]]
 
 
 ### Stories for User Management module
