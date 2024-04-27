@@ -14,3 +14,5 @@ Below is the mind map for the project which consists of 4 main modules.
 | | [View food items and order the menu](https://github.com/mmafrar/yummy/issues/5) | |
 | Order Management | [Place, track, and manage the order for Customers](https://github.com/mmafrar/yummy/issues/6) | [Click Here](https://www.figma.com/file/hjM0xWSadExn3CN0nOfqkv/Yummy?type=design&node-id=67-3&mode=design) |
 | | [Track, update, and manage the incoming order for Admin](https://github.com/mmafrar/yummy/issues/7) | |
+| Contact Management | [Create message in contact page for customer](https://github.com/mmafrar/yummy/issues/12) | |
+| | [View about us restaurant for customers](https://github.com/mmafrar/yummy/issues/14) | |
