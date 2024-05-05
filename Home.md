@@ -4,6 +4,10 @@ Below is the mind map for the project which consists of 4 main modules.
 
 [[/images/mind-map.jpeg|alt=octocat]]
 
+Below is the database design for the application.
+
+[[/images/database-design.jpg|alt=octocat]]
+
 | Module | User Stories | Figma Design |
 | ----------- | ----------- | ----------- |
 | User Management | [Create new account for customer](https://github.com/mmafrar/yummy/issues/1) | [Click Here](https://www.figma.com/file/hjM0xWSadExn3CN0nOfqkv/Yummy?type=design&node-id=67-2&mode=design) |
