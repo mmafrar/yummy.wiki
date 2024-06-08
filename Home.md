@@ -4,6 +4,10 @@ Below is the mind map for the project which consists of 4 main modules.
 
 [[/images/mind-map.jpeg|alt=octocat]]
 
+Below is the application structure for the project.
+
+[[/images/application-structure.jpg|alt=octocat]]
+
 Below is the database design for the application.
 
 [[/images/database-design.jpg|alt=octocat]]

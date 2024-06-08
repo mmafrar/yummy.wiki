@@ -1,1 +1,1 @@
-© 2024 Yummy. All rights reserved.
+Copyright (c) 2024 Fantastic Five
